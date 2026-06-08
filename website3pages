@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Home</title>
+</head>
+<body>
+<nav>
+<a href="website3pages">Home</a> |
+<a href="about.html">About</a> |
+<a href="contact.html">Contact</a>
+</nav>
+
+<h1>Home page</h1>
+<p>Welcome to my site. Interact</p>
+</body>
+</html>
